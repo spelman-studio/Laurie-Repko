@@ -1,0 +1,421 @@
+/* ==========================================
+   BASE + RESET
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background: #0b1f16; /* deep forest green */
+    color: #f3f1e7;      /* warm off-white text */
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+/* ==========================================
+   TYPOGRAPHY
+========================================== */
+
+h1, h2, h3, h4 {
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    color: #f7f5ee;
+}
+
+p {
+    color: #d8d6cc;
+}
+
+a {
+    color: #a7d7b8;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+a:hover {
+    color: #d3f2df;
+}
+
+/* ==========================================
+   PROGRESS BAR
+========================================== */
+
+#progress-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 3px;
+    width: 0%;
+    background: linear-gradient(90deg, #2ecc71, #a7d7b8);
+    z-index: 9999;
+}
+
+/* ==========================================
+   NAVIGATION
+========================================== */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(11, 31, 22, 0.85);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(167, 215, 184, 0.12);
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    max-height: 40px;
+    width: auto;
+    display: block;
+}
+
+.logo h2 {
+    font-size: 22px;
+}
+
+.logo span {
+    font-size: 10px;
+    letter-spacing: 0.3em;
+    color: #93c9a9;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: #cfe8d8;
+}
+
+.nav-links a:hover {
+    color: #ffffff;
+}
+
+/* Buttons */
+.nav-buttons button {
+    background: transparent;
+    border: 1px solid rgba(167, 215, 184, 0.25);
+    color: #cfe8d8;
+    padding: 8px 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nav-buttons button:hover {
+    border-color: #a7d7b8;
+    color: #fff;
+}
+
+/* ==========================================
+   HERO
+========================================== */
+
+.hero {
+    max-width: 1200px;
+    margin: auto;
+    padding: 100px 24px;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.35em;
+    font-size: 12px;
+    color: #93c9a9;
+}
+
+.hero h1 {
+    font-size: 64px;
+    line-height: 1.1;
+    margin-top: 18px;
+}
+
+.intro {
+    margin-top: 22px;
+    font-size: 18px;
+    color: #d8d6cc;
+    max-width: 520px;
+}
+
+.hero-buttons {
+    margin-top: 32px;
+    display: flex;
+    gap: 14px;
+}
+
+.btn {
+    padding: 12px 22px;
+    border-radius: 999px;
+    font-size: 14px;
+    letter-spacing: 0.05em;
+    transition: 0.3s ease;
+}
+
+.btn.primary {
+    background: #1f5c3f;
+    color: #fff;
+    border: 1px solid transparent;
+}
+
+.btn.primary:hover {
+    background: #2a7a53;
+}
+
+.btn.secondary {
+    border: 1px solid rgba(167, 215, 184, 0.35);
+    color: #cfe8d8;
+}
+
+.btn.secondary:hover {
+    background: rgba(167, 215, 184, 0.08);
+}
+
+/* Hero image */
+.hero-image img {
+    width: 100%;
+    border-radius: 20px;
+    filter: contrast(1.05) saturate(1.1);
+}
+
+.small-image img {
+    width: 50%;
+    border-radius: 20px;
+    filter: contrast(1.05) saturate(1.1);
+}
+
+/* ==========================================
+   FEATURED ARTICLE
+========================================== */
+
+.featured-article {
+    max-width: 1100px;
+    margin: auto;
+    padding: 80px 24px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.featured-article img {
+    width: 100%;
+    border-radius: 18px;
+}
+
+.category {
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    color: #93c9a9;
+}
+
+.featured-article h2 {
+    font-size: 42px;
+    margin-top: 14px;
+}
+
+.featured-article p {
+    margin-top: 16px;
+}
+
+/* ==========================================
+   ARTICLE GRID
+========================================== */
+
+.article-grid {
+    max-width: 1100px;
+    margin: auto;
+    padding: 80px 24px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(167, 215, 184, 0.12);
+    border-radius: 18px;
+    overflow: hidden;
+    transition: 0.35s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(167, 215, 184, 0.3);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content span {
+    font-size: 10px;
+    letter-spacing: 0.3em;
+    color: #93c9a9;
+}
+
+.card-content h3 {
+    margin-top: 12px;
+    font-size: 22px;
+}
+
+.card-content p {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #cfcdbf;
+}
+
+/* ==========================================
+   QUOTE SECTION
+========================================== */
+
+.quote-section {
+    padding: 100px 24px;
+    text-align: center;
+    background: radial-gradient(circle at top, #123726, #0b1f16);
+}
+
+blockquote {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 44px;
+    max-width: 800px;
+    margin: auto;
+    color: #e7f4ec;
+}
+
+/* ==========================================
+   NEWSLETTER
+========================================== */
+
+.newsletter {
+    max-width: 800px;
+    margin: auto;
+    padding: 100px 24px;
+    text-align: center;
+}
+
+.newsletter h2 {
+    font-size: 38px;
+}
+
+.newsletter p {
+    margin-top: 12px;
+}
+
+.newsletter form {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.newsletter input {
+    padding: 14px 18px;
+    border-radius: 999px;
+    border: 1px solid rgba(167, 215, 184, 0.25);
+    background: rgba(255, 255, 255, 0.03);
+    color: #fff;
+    width: 280px;
+}
+
+.newsletter button {
+    padding: 14px 22px;
+    border-radius: 999px;
+    border: none;
+    background: #1f5c3f;
+    color: white;
+    cursor: pointer;
+}
+
+.newsletter button:hover {
+    background: #2a7a53;
+}
+
+/* ==========================================
+   ABOUT + FOOTER
+========================================== */
+
+.about {
+    max-width: 800px;
+    margin: auto;
+    padding: 100px 24px;
+    text-align: center;
+}
+
+footer {
+    padding: 60px 24px;
+    text-align: center;
+    border-top: 1px solid rgba(167, 215, 184, 0.12);
+}
+
+.socials a {
+    margin: 0 8px;
+    font-size: 18px;
+    color: #93c9a9;
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 900px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .article-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-article {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    blockquote {
+        font-size: 28px;
+    }
+}
